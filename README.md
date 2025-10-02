@@ -2,6 +2,10 @@
 
 A functional ATM machine demo built with React and TypeScript. This application simulates a real ATM experience with PIN validation, balance checking, deposits, and withdrawals.
 
+## Live Preview
+
+🌐 **[Try the ATM Demo](https://atm-eight-zeta.vercel.app/)**
+
 ## Features
 
 - **PIN Authentication**: Secure PIN entry with validation
