@@ -1,0 +1,18 @@
+.header {
+  background-color: var(--atm-header-bg);
+  display: flex;
+  justify-content: center;
+  border-radius: 1rem;
+  padding: 1rem 4rem;
+  position: relative;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.graffiti {
+  position: absolute;
+  top: 2rem;
+  right: 4.3rem;
+  z-index: 1;
+  width: 200px;
+}

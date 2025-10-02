@@ -1,0 +1,59 @@
+.cards {
+  display: flex;
+  justify-content: space-around;
+}
+
+.card {
+  height: 21px;
+  background: url("../assets/creditcard_sprite.png") no-repeat;
+  width: 28px;
+}
+
+.star {
+  background-position: 0 -23px;
+}
+
+.star.active {
+  background-position: 0 0px;
+}
+
+.pulse {
+  background-position: -40px -23px;
+  width: 40px;
+}
+
+.pulse.active {
+  background-position: -40px 0px;
+}
+
+.meastro {
+  background-position: -94px -23px;
+}
+
+.meastro.active {
+  background-position: -94px 0px;
+}
+
+.mastercard {
+  background-position: -133px -23px;
+}
+
+.mastercard.active {
+  background-position: -133px 0px;
+}
+
+.plus {
+  background-position: -172px -23px;
+}
+
+.plus.active {
+  background-position: -172px 0px;
+}
+
+.visa {
+  background-position: -212px -23px;
+}
+
+.visa.active {
+  background-position: -212px 0px;
+}

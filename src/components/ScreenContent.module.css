@@ -1,0 +1,21 @@
+.content {
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  border: 6px solid #e2e2d6;
+  background-color: var(--atm-screen-bg);
+  height: 270px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+}
+
+.body {
+  display: flex;
+  flex-direction: column-reverse;
+  flex: 1;
+  padding-bottom: 8px;
+  gap: 35px;
+}

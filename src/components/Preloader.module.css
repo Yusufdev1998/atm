@@ -1,0 +1,67 @@
+.preloader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  width: 100%;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 8px;
+}
+
+.message {
+  color: #666;
+  font-size: 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Additional loading states */
+.preloader.processing {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.preloader.validating {
+  background-color: rgba(52, 152, 219, 0.1);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.preloader.error {
+  background-color: rgba(231, 76, 60, 0.1);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.preloader.error .spinner {
+  border-top-color: #e74c3c;
+}
+
+.preloader.success {
+  background-color: rgba(46, 204, 113, 0.1);
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.preloader.success .spinner {
+  border-top-color: #2ecc71;
+}

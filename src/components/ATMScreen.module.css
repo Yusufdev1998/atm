@@ -1,0 +1,11 @@
+.systems {
+  margin-top: 0.4rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.stickerGraf {
+  position: absolute;
+  bottom: 125px;
+  left: 60px;
+}

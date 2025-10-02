@@ -1,0 +1,75 @@
+/* Root CSS variables */
+:root {
+  --app-bg: #9f81ac;
+  --atm-header-bg: #126caf;
+  --atm-body-bg: #f5f5f5;
+  --atm-screen-bg: #7eb4d5;
+  --mono-font: "Press Start 2P", system-ui;
+  --atm-btn-bg: #c1c1c1;
+  --atm-btn-pattern-bg: #9b9b9b;
+}
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default padding */
+ul,
+ol {
+  padding: 0;
+}
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+figure,
+figcaption,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+}
+
+/* Remove list styles on ul, ol elements with a class attribute */
+ul[class],
+ol[class] {
+  list-style: none;
+}
+
+/* Make images easier to work with */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* General styles */
+body {
+  background-color: var(--app-bg);
+  font-family: var(--mono-font);
+}
